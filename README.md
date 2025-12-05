@@ -79,9 +79,5 @@ These help understand overall test difficulty and employee distribution.
 - Financial skills varied widely among the group.  
 - Performance trends indicate training gaps in safety and company policy areas.
 
----
-
-## 📂 Files Included
-- `Employee_Test_Score_Dashboard.xlsx`  
 
 ---
